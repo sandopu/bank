@@ -1,0 +1,2 @@
+-keep class com.bankflow.app.data.** { *; }
+-dontwarn androidx.room.**
